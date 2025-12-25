@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- font manrope -->
+    <link rel="stylesheet" href="./assets/fonts/monrope/stylesheet.css">
+    <!-- remix icon -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css" rel="stylesheet" />
+
+        <!-- css file -->
+        <link rel="stylesheet" href="./assets/css/boootstrap.css">
+    <link rel="stylesheet" href="./assets/css/stayle.css">
+    <link rel="stylesheet" href="./assets/css/media.css">
+</head>
+
+<body>
+
+    <div class="top-notificationbar">
+        <div class="container">
+            <div class="d-flex justify-content-center align-items-center py-2">
+                <p class="m-0"><span class="text-primary">Free delivery</span> on orders over $100 discount</p>
+            </div>
+        </div>
+        <hr class="m-0" />
+    </div>
+    <header>
+        <div class="header-area">
+            <div class="container">
+                <div class="row d-flex justify-content-between align-items-center">
+                    <div class="col-2">
+                        <div class="logo">
+                            <a href="./index.html"><img src="./assets/images/logo.png" alt="main-logo"
+                                    class="img-fluid" /></a>
+                        </div>
+                    </div>
+                    <div class="col-6">
+                        <div class="form-search d-md-flex d-none justify-content-center">
+                            <input type="search" name="search-input" class="search-input" value=""
+                                placeholder="Search our store" required="">
+                            <button class="search-button" type="button">Search</button>
+                        </div>
+                    </div>
+                    <div class="col-4">
+                        <div class="d-flex justify-content-end align-items-center ">
+                            <div class="account d-lg-flex d-none justify-content-center align-items-center">
+                                <div>
+                                    <i class="ri-user-3-line"></i>
+                                </div>
+                                <div>
+                                    <span class="acc-text">Account</span>
+                                    <span class="reg-text">Register \ Log in</span>
+                                </div>
+                            </div>
+                            <div class="heart d-flex justify-content-center align-items-center">
+                                <i class="ri-heart-line m-0"></i>
+                                <p class="m-0">(5)</p>
+                            </div>
+                            <div class="cart-icon position-relative">
+                                <a href="cart.html"><i class="ri-shopping-bag-3-line"></i></a>
+                                <span id="cartCount" class="cart-badge">0</span>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="menu-main">
+            <div class="container">
+                <div class="row d-flex justify-content-between align-items-center">
+                    <div class="col-8">
+                        <div class="p-0">
+                            <div class="nav-menu">
+                                <ul class="d-flex m-0 ps-0 gap-5">
+                                    <li><a href="#"><span class="sp-link-title">Home</span><span class="menu-arrow"><i
+                                                    class="ri-arrow-down-s-line"></i></span></a></li>
+                                    <li><a href="#"><span class="sp-link-title">Shop</span><span class="menu-arrow"><i
+                                                    class="ri-arrow-down-s-line"></i></span></a></li>
+                                    <li><a href="#"><span class="sp-link-title">Collection</span><span
+                                                class="menu-arrow"><i class="ri-arrow-down-s-line"></i></span></a></li>
+                                    <li><a href="#"><span class="sp-link-title">Blog</span><span class="menu-arrow"><i
+                                                    class="ri-arrow-down-s-line"></i></span></a></li>
+                                    <li><a href="#"><span class="sp-link-title">Pages</span><span class="menu-arrow"><i
+                                                    class="ri-arrow-down-s-line"></i></span></a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-4">
+                        <div class="d-flex justify-content-end align-items-center gap-3">
+                            <div class="headphone d-flex justify-content-center align-items-center gap-2">
+                                <span>
+                                    <i class="ri-headphone-line"></i>
+                                </span>
+                                <p c>(210) 123 456 7890</p>
+                            </div>
+                            <div class="price-tag d-flex justify-content-end align-items-center gap-2">
+                                <span class="tag-icon"><i class="ri-price-tag-3-line"></i></span>
+                                <p class="tag-text">Mega sale</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <!-- main banner -->
+    <section class="main-banner">
+        <div class="container">
+            <div class="row">
+                <div class="">
+                    <div class="content-text">
+                        <span class="sub-title">up to 30% off</span>
+                        <h2 class="main-title mt-4"><span>It is all about <br /> the sound</span></h2>
+                        <div class="btn-block">
+                            <a href="#" class="">
+                                <span class="shopnow">Shop now</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- // product section -->
+
+    <section class="trending">
+        <h2>Trending Products</h2>
+
+        <div class="container">
+            <div class="row g-4" id="productGrid">
+            <!-- Products rendered by JS -->
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Our customers love -->
+    <section class="customers-love">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <div class="customers-main-title">
+                        <h2>Our customers love</h2>
+                    </div>
+                </div>
+            </div>
+            <div class="row gy-md-5 gy-4">
+                <div class="col-xl-4 col-md-6 col-12">
+                    <div class="testi-content">
+                        <div class="test-quite">
+                            <i class="ri-double-quotes-l"></i>
+                        </div>
+                        <div class="testi-desc">
+                            <p>
+                                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
+                                incididunt
+                            </p>
+                        </div>
+                        <div class="testi-image">
+                            <span>
+                                <img src="./assets/images/test-2.jpg" class="img-fluid" alt="test-2">
+                            </span>
+                        </div>
+                        <div class="author-info">
+                            <h6>Penny albritton</h6>
+                        </div>
+                        <span class="review-star">
+                            <svg class="svg-inline--fa fa-star fa-w-18" aria-hidden="true" focusable="false"
+                                data-prefix="fas" data-icon="star" role="img" xmlns="http://www.w3.org/2000/svg"
+                                viewBox="0 0 576 512" data-fa-i2svg="">
+                                <path fill="currentColor"
+                                    d="M259.3 17.8L194 150.2 47.9 171.5c-26.2 3.8-36.7 36.1-17.7 54.6l105.7 103-25 145.5c-4.5 26.3 23.2 46 46.4 33.7L288 439.6l130.7 68.7c23.2 12.2 50.9-7.4 46.4-33.7l-25-145.5 105.7-103c19-18.5 8.5-50.8-17.7-54.6L382 150.2 316.7 17.8c-11.7-23.6-45.6-23.9-57.4 0z">
+                                </path>
+                            </svg><!-- <i class="fas fa-star"></i> Font Awesome fontawesome.com -->
+                            <svg class="svg-inline--fa fa-star fa-w-18" aria-hidden="true" focusable="false"
+                                data-prefix="fas" data-icon="star" role="img" xmlns="http://www.w3.org/2000/svg"
+                                viewBox="0 0 576 512" data-fa-i2svg="">
+                                <path fill="currentColor"
+                                    d="M259.3 17.8L194 150.2 47.9 171.5c-26.2 3.8-36.7 36.1-17.7 54.6l105.7 103-25 145.5c-4.5 26.3 23.2 46 46.4 33.7L288 439.6l130.7 68.7c23.2 12.2 50.9-7.4 46.4-33.7l-25-145.5 105.7-103c19-18.5 8.5-50.8-17.7-54.6L382 150.2 316.7 17.8c-11.7-23.6-45.6-23.9-57.4 0z">
+                                </path>
+                            </svg><!-- <i class="fas fa-star"></i> Font Awesome fontawesome.com -->
+                            <svg class="svg-inline--fa fa-star fa-w-18" aria-hidden="true" focusable="false"
+                                data-prefix="fas" data-icon="star" role="img" xmlns="http://www.w3.org/2000/svg"
+                                viewBox="0 0 576 512" data-fa-i2svg="">
+                                <path fill="currentColor"
+                                    d="M259.3 17.8L194 150.2 47.9 171.5c-26.2 3.8-36.7 36.1-17.7 54.6l105.7 103-25 145.5c-4.5 26.3 23.2 46 46.4 33.7L288 439.6l130.7 68.7c23.2 12.2 50.9-7.4 46.4-33.7l-25-145.5 105.7-103c19-18.5 8.5-50.8-17.7-54.6L382 150.2 316.7 17.8c-11.7-23.6-45.6-23.9-57.4 0z">
+                                </path>
+                            </svg><!-- <i class="fas fa-star"></i> Font Awesome fontawesome.com -->
+                            <svg class="svg-inline--fa fa-star fa-w-18" aria-hidden="true" focusable="false"
+                                data-prefix="fas" data-icon="star" role="img" xmlns="http://www.w3.org/2000/svg"
+                                viewBox="0 0 576 512" data-fa-i2svg="">
+                                <path fill="currentColor"
+                                    d="M259.3 17.8L194 150.2 47.9 171.5c-26.2 3.8-36.7 36.1-17.7 54.6l105.7 103-25 145.5c-4.5 26.3 23.2 46 46.4 33.7L288 439.6l130.7 68.7c23.2 12.2 50.9-7.4 46.4-33.7l-25-145.5 105.7-103c19-18.5 8.5-50.8-17.7-54.6L382 150.2 316.7 17.8c-11.7-23.6-45.6-23.9-57.4 0z">
+                                </path>
+                            </svg><!-- <i class="fas fa-star"></i> Font Awesome fontawesome.com -->
+                            <svg class="svg-inline--fa fa-star fa-w-18" aria-hidden="true" focusable="false"
+                                data-prefix="fas" data-icon="star" role="img" xmlns="http://www.w3.org/2000/svg"
+                                viewBox="0 0 576 512" data-fa-i2svg="">
+                                <path fill="currentColor"
+                                    d="M259.3 17.8L194 150.2 47.9 171.5c-26.2 3.8-36.7 36.1-17.7 54.6l105.7 103-25 145.5c-4.5 26.3 23.2 46 46.4 33.7L288 439.6l130.7 68.7c23.2 12.2 50.9-7.4 46.4-33.7l-25-145.5 105.7-103c19-18.5 8.5-50.8-17.7-54.6L382 150.2 316.7 17.8c-11.7-23.6-45.6-23.9-57.4 0z">
+                                </path>
+                            </svg><!-- <i class="fas fa-star"></i> Font Awesome fontawesome.com -->
+                        </span>
+                    </div>
+                </div>
+                <div class="col-xl-4 col-md-6 col-12">
+                    <div class="testi-content">
+                        <div class="test-quite">
+                            <i class="ri-double-quotes-l"></i>
+                        </div>
+                        <div class="testi-desc">
+                            <p>
+                                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
+                                incididunt
+                            </p>
+                        </div>
+                        <div class="testi-image">
+                            <span>
+                                <img src="./assets/images/test-3.jpg" class="img-fluid" alt="test-2">
+                            </span>
+                        </div>
+                        <div class="author-info">
+                            <h6>Kylie williams</h6>
+                        </div>
+                        <span class="review-star">
+                            <svg class="svg-inline--fa fa-star fa-w-18" aria-hidden="true" focusable="false"
+                                data-prefix="fas" data-icon="star" role="img" xmlns="http://www.w3.org/2000/svg"
+                                viewBox="0 0 576 512" data-fa-i2svg="">
+                                <path fill="currentColor"
+                                    d="M259.3 17.8L194 150.2 47.9 171.5c-26.2 3.8-36.7 36.1-17.7 54.6l105.7 103-25 145.5c-4.5 26.3 23.2 46 46.4 33.7L288 439.6l130.7 68.7c23.2 12.2 50.9-7.4 46.4-33.7l-25-145.5 105.7-103c19-18.5 8.5-50.8-17.7-54.6L382 150.2 316.7 17.8c-11.7-23.6-45.6-23.9-57.4 0z">
+                                </path>
+                            </svg><!-- <i class="fas fa-star"></i> Font Awesome fontawesome.com -->
+                            <svg class="svg-inline--fa fa-star fa-w-18" aria-hidden="true" focusable="false"
+                                data-prefix="fas" data-icon="star" role="img" xmlns="http://www.w3.org/2000/svg"
+                                viewBox="0 0 576 512" data-fa-i2svg="">
+                                <path fill="currentColor"
+                                    d="M259.3 17.8L194 150.2 47.9 171.5c-26.2 3.8-36.7 36.1-17.7 54.6l105.7 103-25 145.5c-4.5 26.3 23.2 46 46.4 33.7L288 439.6l130.7 68.7c23.2 12.2 50.9-7.4 46.4-33.7l-25-145.5 105.7-103c19-18.5 8.5-50.8-17.7-54.6L382 150.2 316.7 17.8c-11.7-23.6-45.6-23.9-57.4 0z">
+                                </path>
+                            </svg><!-- <i class="fas fa-star"></i> Font Awesome fontawesome.com -->
+                            <svg class="svg-inline--fa fa-star fa-w-18" aria-hidden="true" focusable="false"
+                                data-prefix="fas" data-icon="star" role="img" xmlns="http://www.w3.org/2000/svg"
+                                viewBox="0 0 576 512" data-fa-i2svg="">
+                                <path fill="currentColor"
+                                    d="M259.3 17.8L194 150.2 47.9 171.5c-26.2 3.8-36.7 36.1-17.7 54.6l105.7 103-25 145.5c-4.5 26.3 23.2 46 46.4 33.7L288 439.6l130.7 68.7c23.2 12.2 50.9-7.4 46.4-33.7l-25-145.5 105.7-103c19-18.5 8.5-50.8-17.7-54.6L382 150.2 316.7 17.8c-11.7-23.6-45.6-23.9-57.4 0z">
+                                </path>
+                            </svg><!-- <i class="fas fa-star"></i> Font Awesome fontawesome.com -->
+                            <svg class="svg-inline--fa fa-star fa-w-18" aria-hidden="true" focusable="false"
+                                data-prefix="fas" data-icon="star" role="img" xmlns="http://www.w3.org/2000/svg"
+                                viewBox="0 0 576 512" data-fa-i2svg="">
+                                <path fill="currentColor"
+                                    d="M259.3 17.8L194 150.2 47.9 171.5c-26.2 3.8-36.7 36.1-17.7 54.6l105.7 103-25 145.5c-4.5 26.3 23.2 46 46.4 33.7L288 439.6l130.7 68.7c23.2 12.2 50.9-7.4 46.4-33.7l-25-145.5 105.7-103c19-18.5 8.5-50.8-17.7-54.6L382 150.2 316.7 17.8c-11.7-23.6-45.6-23.9-57.4 0z">
+                                </path>
+                            </svg><!-- <i class="fas fa-star"></i> Font Awesome fontawesome.com -->
+                            <svg class="svg-inline--fa fa-star fa-w-18" aria-hidden="true" focusable="false"
+                                data-prefix="fas" data-icon="star" role="img" xmlns="http://www.w3.org/2000/svg"
+                                viewBox="0 0 576 512" data-fa-i2svg="">
+                                <path fill="currentColor"
+                                    d="M259.3 17.8L194 150.2 47.9 171.5c-26.2 3.8-36.7 36.1-17.7 54.6l105.7 103-25 145.5c-4.5 26.3 23.2 46 46.4 33.7L288 439.6l130.7 68.7c23.2 12.2 50.9-7.4 46.4-33.7l-25-145.5 105.7-103c19-18.5 8.5-50.8-17.7-54.6L382 150.2 316.7 17.8c-11.7-23.6-45.6-23.9-57.4 0z">
+                                </path>
+                            </svg><!-- <i class="fas fa-star"></i> Font Awesome fontawesome.com -->
+                        </span>
+                    </div>
+                </div>
+                <div class="col-xl-4 col-md-6 col-12">
+                    <div class="testi-content">
+                        <div class="test-quite">
+                            <i class="ri-double-quotes-l"></i>
+                        </div>
+                        <div class="testi-desc">
+                            <p>
+                                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
+                                incididunt
+                            </p>
+                        </div>
+                        <div class="testi-image">
+                            <span>
+                                <img src="./assets/images/test-4.jpg" class="img-fluid" alt="test-2">
+                            </span>
+                        </div>
+                        <div class="author-info">
+                            <h6>Oscar nommanee</h6>
+                        </div>
+                        <span class="review-star">
+                            <svg class="svg-inline--fa fa-star fa-w-18" aria-hidden="true" focusable="false"
+                                data-prefix="fas" data-icon="star" role="img" xmlns="http://www.w3.org/2000/svg"
+                                viewBox="0 0 576 512" data-fa-i2svg="">
+                                <path fill="currentColor"
+                                    d="M259.3 17.8L194 150.2 47.9 171.5c-26.2 3.8-36.7 36.1-17.7 54.6l105.7 103-25 145.5c-4.5 26.3 23.2 46 46.4 33.7L288 439.6l130.7 68.7c23.2 12.2 50.9-7.4 46.4-33.7l-25-145.5 105.7-103c19-18.5 8.5-50.8-17.7-54.6L382 150.2 316.7 17.8c-11.7-23.6-45.6-23.9-57.4 0z">
+                                </path>
+                            </svg><!-- <i class="fas fa-star"></i> Font Awesome fontawesome.com -->
+                            <svg class="svg-inline--fa fa-star fa-w-18" aria-hidden="true" focusable="false"
+                                data-prefix="fas" data-icon="star" role="img" xmlns="http://www.w3.org/2000/svg"
+                                viewBox="0 0 576 512" data-fa-i2svg="">
+                                <path fill="currentColor"
+                                    d="M259.3 17.8L194 150.2 47.9 171.5c-26.2 3.8-36.7 36.1-17.7 54.6l105.7 103-25 145.5c-4.5 26.3 23.2 46 46.4 33.7L288 439.6l130.7 68.7c23.2 12.2 50.9-7.4 46.4-33.7l-25-145.5 105.7-103c19-18.5 8.5-50.8-17.7-54.6L382 150.2 316.7 17.8c-11.7-23.6-45.6-23.9-57.4 0z">
+                                </path>
+                            </svg><!-- <i class="fas fa-star"></i> Font Awesome fontawesome.com -->
+                            <svg class="svg-inline--fa fa-star fa-w-18" aria-hidden="true" focusable="false"
+                                data-prefix="fas" data-icon="star" role="img" xmlns="http://www.w3.org/2000/svg"
+                                viewBox="0 0 576 512" data-fa-i2svg="">
+                                <path fill="currentColor"
+                                    d="M259.3 17.8L194 150.2 47.9 171.5c-26.2 3.8-36.7 36.1-17.7 54.6l105.7 103-25 145.5c-4.5 26.3 23.2 46 46.4 33.7L288 439.6l130.7 68.7c23.2 12.2 50.9-7.4 46.4-33.7l-25-145.5 105.7-103c19-18.5 8.5-50.8-17.7-54.6L382 150.2 316.7 17.8c-11.7-23.6-45.6-23.9-57.4 0z">
+                                </path>
+                            </svg><!-- <i class="fas fa-star"></i> Font Awesome fontawesome.com -->
+                            <svg class="svg-inline--fa fa-star fa-w-18" aria-hidden="true" focusable="false"
+                                data-prefix="fas" data-icon="star" role="img" xmlns="http://www.w3.org/2000/svg"
+                                viewBox="0 0 576 512" data-fa-i2svg="">
+                                <path fill="currentColor"
+                                    d="M259.3 17.8L194 150.2 47.9 171.5c-26.2 3.8-36.7 36.1-17.7 54.6l105.7 103-25 145.5c-4.5 26.3 23.2 46 46.4 33.7L288 439.6l130.7 68.7c23.2 12.2 50.9-7.4 46.4-33.7l-25-145.5 105.7-103c19-18.5 8.5-50.8-17.7-54.6L382 150.2 316.7 17.8c-11.7-23.6-45.6-23.9-57.4 0z">
+                                </path>
+                            </svg><!-- <i class="fas fa-star"></i> Font Awesome fontawesome.com -->
+                            <svg class="svg-inline--fa fa-star-half-alt fa-w-17" aria-hidden="true" focusable="false"
+                                data-prefix="fas" data-icon="star-half-alt" role="img"
+                                xmlns="http://www.w3.org/2000/svg" viewBox="0 0 536 512" data-fa-i2svg="">
+                                <path fill="currentColor"
+                                    d="M508.55 171.51L362.18 150.2 296.77 17.81C290.89 5.98 279.42 0 267.95 0c-11.4 0-22.79 5.9-28.69 17.81l-65.43 132.38-146.38 21.29c-26.25 3.8-36.77 36.09-17.74 54.59l105.89 103-25.06 145.48C86.98 495.33 103.57 512 122.15 512c4.93 0 10-1.17 14.87-3.75l130.95-68.68 130.94 68.7c4.86 2.55 9.92 3.71 14.83 3.71 18.6 0 35.22-16.61 31.66-37.4l-25.03-145.49 105.91-102.98c19.04-18.5 8.52-50.8-17.73-54.6zm-121.74 123.2l-18.12 17.62 4.28 24.88 19.52 113.45-102.13-53.59-22.38-11.74.03-317.19 51.03 103.29 11.18 22.63 25.01 3.64 114.23 16.63-82.65 80.38z">
+                                </path>
+                            </svg> </span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <div class="offer-text-area">
+        <div class="offer-text-wrap">
+            <div class="offer-text">
+                <ul>
+                    <li class="text1">
+                        <div class="offer-text-block">
+                            <p>Summer sale discount 40% off all products</p>
+                        </div>
+                        <div class="offer-text-block">
+                            <p>Explore the latest shopping related offers</p>
+                        </div>
+                        <div class="offer-text-block">
+                            <p>Newest products 10% off use code: NEW10</p>
+                        </div>
+                        <div class="offer-text-block">
+                            <p>Summer sale discount 40% off all products</p>
+                        </div>
+                        <div class="offer-text-block">
+                            <p>Explore the latest shopping related offers</p>
+                        </div>
+                    </li>
+                    <!-- <li class="text2">
+                            <div class="offer-text-block">
+                                <p>Summer sale discount 40% off all products</p>
+                            </div>
+                            <div class="offer-text-block">
+                                <p>Explore the latest shopping related offers</p>
+                            </div>
+                            <div class="offer-text-block">
+                                <p>Newest products 10% off use code: NEW10</p>
+                            </div>
+                            <div class="offer-text-block">
+                                <p>Summer sale discount 40% off all products</p>
+                            </div>
+                            <div class="offer-text-block">
+                                <p>Explore the latest shopping related offers</p>
+                            </div>
+                        </li> -->
+                    <li class="text1">
+                        <div class="offer-text-block">
+                            <p>Summer sale discount 40% off all products</p>
+                        </div>
+                        <div class="offer-text-block">
+                            <p>Explore the latest shopping related offers</p>
+                        </div>
+                        <div class="offer-text-block">
+                            <p>Newest products 10% off use code: NEW10</p>
+                        </div>
+                        <div class="offer-text-block">
+                            <p>Summer sale discount 40% off all products</p>
+                        </div>
+                        <div class="offer-text-block">
+                            <p>Explore the latest shopping related offers</p>
+                        </div>
+                    </li>
+                    <!-- <li class="text2">
+                            <div class="offer-text-block">
+                                <p>Summer sale discount 40% off all products</p>
+                            </div>
+                            <div class="offer-text-block">
+                                <p>Explore the latest shopping related offers</p>
+                            </div>
+                            <div class="offer-text-block">
+                                <p>Newest products 10% off use code: NEW10</p>
+                            </div>
+                            <div class="offer-text-block">
+                                <p>Summer sale discount 40% off all products</p>
+                            </div>
+                            <div class="offer-text-block">
+                                <p>Explore the latest shopping related offers</p>
+                            </div>
+                        </li> -->
+                    <li class="text1">
+                        <div class="offer-text-block">
+                            <p>Summer sale discount 40% off all products</p>
+                        </div>
+                        <div class="offer-text-block">
+                            <p>Explore the latest shopping related offers</p>
+                        </div>
+                        <div class="offer-text-block">
+                            <p>Newest products 10% off use code: NEW10</p>
+                        </div>
+                        <div class="offer-text-block">
+                            <p>Summer sale discount 40% off all products</p>
+                        </div>
+                        <div class="offer-text-block">
+                            <p>Explore the latest shopping related offers</p>
+                        </div>
+                    </li>
+                    <!-- <li class="text2">
+                            <div class="offer-text-block">
+                                <p>Summer sale discount 40% off all products</p>
+                            </div>
+                            <div class="offer-text-block">
+                                <p>Explore the latest shopping related offers</p>
+                            </div>
+                            <div class="offer-text-block">
+                                <p>Newest products 10% off use code: NEW10</p>
+                            </div>
+                            <div class="offer-text-block">
+                                <p>Summer sale discount 40% off all products</p>
+                            </div>
+                            <div class="offer-text-block">
+                                <p>Explore the latest shopping related offers</p>
+                            </div>
+                        </li> -->
+                    <li class="text1">
+                        <div class="offer-text-block">
+                            <p>Summer sale discount 40% off all products</p>
+                        </div>
+                        <div class="offer-text-block">
+                            <p>Explore the latest shopping related offers</p>
+                        </div>
+                        <div class="offer-text-block">
+                            <p>Newest products 10% off use code: NEW10</p>
+                        </div>
+                        <div class="offer-text-block">
+                            <p>Summer sale discount 40% off all products</p>
+                        </div>
+                        <div class="offer-text-block">
+                            <p>Explore the latest shopping related offers</p>
+                        </div>
+                    </li>
+                    <!-- <li class="text2">
+                            <div class="offer-text-block">
+                                <p>Summer sale discount 40% off all products</p>
+                            </div>
+                            <div class="offer-text-block">
+                                <p>Explore the latest shopping related offers</p>
+                            </div>
+                            <div class="offer-text-block">
+                                <p>Newest products 10% off use code: NEW10</p>
+                            </div>
+                            <div class="offer-text-block">
+                                <p>Summer sale discount 40% off all products</p>
+                            </div>
+                            <div class="offer-text-block">
+                                <p>Explore the latest shopping related offers</p>
+                            </div>
+                        </li> -->
+                </ul>
+            </div>
+        </div>
+    </div>
+    <!-- footer area -->
+    <footer>
+        <div class="container">
+            <div class="row d-flex justify-content-md-between justify-content-center  gy-4">
+                <div class="col-lg-2 col-md-3 col-sm-6 col-12">
+                    <div>
+                        <h6 class="ft-title">
+                            Information
+                        </h6>
+                        <p class="ftlink-li">About us</p>
+                        <p class="ftlink-li">Privacy policy</p>
+                        <p class="ftlink-li">Refund policy</p>
+                        <p class="ftlink-li">Terms condition</p>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-3 col-sm-6 col-12">
+                    <div>
+                        <h6 class="ft-title">
+                            Support
+                        </h6>
+                        <p class="ftlink-li">Contact us</p>
+                        <p class="ftlink-li">Faq's</p>
+                        <p class="ftlink-li">News</p>
+                        <p class="ftlink-li">Help & support</p>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-3 col-sm-6 col-12">
+                    <div>
+                        <h6 class="ft-title">
+                            My account
+                        </h6>
+                        <p class="ftlink-li">Order & returns</p>
+                        <p class="ftlink-li">Manage account</p>
+                        <p class="ftlink-li">Saved items</p>
+                        <p class="ftlink-li">Our story</p>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-3 col-sm-6 col-12">
+                    <div>
+                        <h6 class="ft-title">
+                            Category
+                        </h6>
+                        <p class="ftlink-li">Computer</p>
+                        <p class="ftlink-li">Mobile</p>
+                        <p class="ftlink-li">Pendrive</p>
+                        <p class="ftlink-li">Headphone</p>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-3 col-sm-6 col-12">
+                    <div>
+                        <h6 class="ft-title">
+                            Followed by
+                        </h6>
+                        <p class="ftlink-li">Facebook</p>
+                        <p class="ftlink-li">Instagram</p>
+                        <p class="ftlink-li">Dribbble</p>
+                        <p class="ftlink-li">Twitter</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- js file -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="./assets/js/index.js"></script>
+    <script src="./assets/js/bootstrap.js"></script>
+
+</body>
+
+</html>
